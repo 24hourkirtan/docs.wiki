@@ -1,1 +1,1 @@
-Welcome to the 24 Hour Kirtan radio wiki
+Welcome to the 24 Hour Kirtan radio documentation.
