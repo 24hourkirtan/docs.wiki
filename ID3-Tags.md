@@ -14,3 +14,17 @@ Alternatively, we can provide you with a web based [Sourceforge](http://getid3.s
 ![getid3 web based id3 tag editor](http://24hourkirtan.fm/wp-content/uploads/2018/02/getid3_web_based_ID3_tag_editor.png)
 
 Here you can only edit single MP3 files and those files have to be uploaded to our streaming server first.
+
+## Examples
+
+* Song: Nama Sevanam Kirtan Festival Zurich April 2017 (name of the Kirtan festival and the year)
+* Artist: Ananda Caitanya (without Dasa or Devi Dasi)
+* Album: Nama Sevanam Kirtan Festival (name of the festival without year)
+* Genre: Kirtan
+* Year: 2017
+
+* Song: Bhakti Sangama Ukraine 2017.09.04 (name of the Kirtan festival and the year)
+* Artist: Yogindra (without Dasa or Devi Dasi)
+* Album: Bhakti Sangama Ukraine (name of the festival without year)
+* Genre: Kirtan
+* Year: 2017
