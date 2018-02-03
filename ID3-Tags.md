@@ -23,7 +23,7 @@ Here you can only edit single MP3 files and those files have to be uploaded to o
 * Year: 2017
 
 ## Example 2
-* Song: Bhakti Sangama Ukraine 2017.09.04 (name of the Kirtan festival and the year)
+* Song: Bhakti Sangama Ukraine 2017.09.04 (name of the Kirtan festival and the date)
 * Artist: Yogindra (without Dasa or Devi Dasi)
 * Album: Bhakti Sangama Ukraine (name of the festival without year)
 * Genre: Kirtan
